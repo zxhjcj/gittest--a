@@ -1,0 +1,11 @@
+﻿C:\Users\HP\anaconda3\python.exe : C:\Users\HP\anaconda3\Lib\site-packages\sklearn\cluster\_kmeans.py:1419: UserWarning: KMeans is known to ha
+ve a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable 
+OMP_NUM_THREADS=1.
+所在位置 行:1 字符: 1
++ C:\Users\HP\anaconda3\python.exe -c "import numpy as np; import matpl ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\HP\ana..._NUM_THREADS=1.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+SUCCESS: figure saved
